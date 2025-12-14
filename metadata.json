@@ -1,0 +1,5 @@
+{
+  "name": "WormGPT Terminal",
+  "description": "A simulated WormGPT interface. It provides a 'jailbroken' persona but strictly generates fake, harmless code for entertainment purposes.",
+  "requestFramePermissions": []
+}
